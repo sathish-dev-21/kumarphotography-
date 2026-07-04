@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kumar Photography — Video Editor Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="nav">
+  <div class="nav-brand">KUMAR<span> </span><span style="color:accent-red">PHOTOGRAPHY</span></div>
+  <div class="nav-timecode" id="timecode">
+    <span class="rec-dot"></span>00:00:00:00
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-frame-label">SCENE 01 — INTRO</div>
+  <h1 class="hero-title">EVERY STORY<br>DESERVES A<br><span class="accent-red">GOOD CUT.</span></h1>
+  <p class="hero-sub">Video editing &amp; photo retouching for weddings, brands, reels and music videos.</p>
+  <a href="#contact" class="btn-primary">Send Enquiry</a>
+</section>
+
+<!-- ===== PACKAGES ===== -->
+<section class="packages" id="packages">
+  <h2 class="section-title">PACKAGES</h2>
+
+  <div class="package-row">
+    <span class="package-index">01</span>
+    <div class="package-body">
+      <h3>Wedding Highlight</h3>
+      <p>3-5 min cinematic edit, color grade, sound design.</p>
+      <div class="package-price">₹300</div>
+    </div>
+  </div>
+  <div class="divider"></div>
+
+  <div class="package-row">
+    <span class="package-index">02</span>
+    <div class="package-body">
+      <h3>Instagram Reels (Pack of 5)</h3>
+      <p>15-60 sec each, trending cuts, captions, transitions.</p>
+      <div class="package-price">₹200</div>
+    </div>
+  </div>
+  <div class="divider"></div>
+
+  <div class="package-row">
+    <span class="package-index">03</span>
+    <div class="package-body">
+      <h3>Brand Film</h3>
+      <p>2-4 min, scripting support, motion graphics included.</p>
+      <div class="package-price">₹200</div>
+    </div>
+  </div>
+  <div class="divider"></div>
+
+  <div class="package-row">
+    <span class="package-index">04</span>
+    <div class="package-body">
+      <h3>Music Video</h3>
+      <p>Full edit with beat-sync, VFX, color grade.</p>
+      <div class="package-price">₹200</div>
+    </div>
+  </div>
+  <div class="divider"></div>
+
+  <div class="package-row">
+    <span class="package-index">05</span>
+    <div class="package-body">
+      <h3>Photo Editing</h3>
+      <p>Retouching, color correction, batch edits — per photo or bulk packages.</p>
+      <div class="package-price">₹50 <span class="mono-unit">/ photo</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact" id="contact">
+  <h2 class="section-title">GET IN TOUCH</h2>
+  <p class="contact-sub">Tell me about your project. I'll reply within 24 hours.</p>
+
+  <form action="https://formsubmit.co/thalakumar0761@gmail.com" method="POST" class="contact-form">
+
+    <!-- Formsubmit config -->
+    <input type="hidden" name="_subject" value="New Enquiry — Kumar Photography">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_next" value="https://kumarphotography.vercel.app/thankyou.html">
+    <input type="hidden" name="_template" value="table">
+
+    <label for="name">Client Name</label>
+    <input type="text" id="name" name="Client Name" placeholder="Your full name" required>
+
+    <label for="phone">Contact Number</label>
+    <input type="tel" id="phone" name="Contact Number" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+
+    <label for="package">Package</label>
+    <select id="package" name="Package" required>
+      <option value="" disabled selected>Select a package</option>
+      <option value="Wedding Highlight — ₹300">Wedding Highlight — ₹300</option>
+      <option value="Instagram Reels (Pack of 5) — ₹200">Instagram Reels (Pack of 5) — ₹200</option>
+      <option value="Brand Film — ₹200">Brand Film — ₹200</option>
+      <option value="Music Video — ₹200">Music Video — ₹200</option>
+      <option value="Photo Editing — ₹50/photo">Photo Editing — ₹50/photo</option>
+    </select>
+
+    <label for="purpose">Purpose</label>
+    <textarea id="purpose" name="Purpose" rows="4" placeholder="Tell me a bit about your project..." required></textarea>
+
+    <button type="submit" class="btn-primary btn-submit">Send Enquiry</button>
+  </form>
+</section>
+
+<footer class="footer">
+  <p>© <span id="year"></span> Kumar Photography. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
